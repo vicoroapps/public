@@ -80,7 +80,7 @@
       "forceUpdate":[
          {
             "id":"force_update_versions",
-            "enabled":false,
+            "enabled":true,
             "matchMode":"and",
             "targeting":{
                "countries":{
@@ -92,11 +92,10 @@
                   ]
                },
                "platforms":[
-                  "android",
-                  "ios"
+                  "android"
                ],
                "versions":[
-                  
+                  "<2.2.6"
                ]
             },
             "value":{
